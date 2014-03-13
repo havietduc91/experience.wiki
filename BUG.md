@@ -1,0 +1,1 @@
+http://dep.vieted.com/user/forgot-password
