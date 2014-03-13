@@ -8,3 +8,4 @@
 8. Khi người dùng chưa đăng nhập, khi chuyển trang thì bị chuyển từ tiếng việt sang chưa dịch (khi click vào bài test)http://answers.vieted.com/eng/154-cac-bac-giup-meeeeeeeeeee.html
 9. xem lại khi làm bài test xong, thì click vào progress vẫn báo bạn chưa làm bài tập này
 10. Xem lại ở cuối có chữ chưa có thẻ nhớ nào
+11. Xem lại xem user xem tại sao lại chưa vào được các khóa học, khi khóa học đã public rồi
