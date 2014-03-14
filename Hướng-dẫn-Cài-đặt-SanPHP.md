@@ -83,5 +83,5 @@ pass: 123
 Là do chưa chạy file redis-server.exe
 ### 3.	Phải chạy trên http://fun.local/ chứ không chạy trên  http://localhost/fun
 ### 4.	Khi khởi động mongodb thì phát hiện lỗi: the process terminated unexpectedly error 1067 thì chúng ta phải vào trong C:/data/db xóa toàn bộ dữ liệu trong đó và khởi động lại là OK.
-
+### 5. Khởi động apache không lên, có thể do mình đổi cổng Listen 80 -> 8080
 
