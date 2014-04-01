@@ -28,15 +28,17 @@ Vào trong file httpd-vhost.conf ở trong thư mục xampp/apache/conf/extra
 
 Bước 2: Thiết lập host ảo trong file host trong C:\Windows\System32\Drivers\etc
 ta sẽ thiết lập host ảo rockmongo.local bằng cách khai báo :
-
        127.0.0.1       rockmongo.local
-
     Chú ý: Giới thiệu luôn về cài đặt rockmongo:
+
     Bước 1: Download thư mục rockmongo tại đường dẫn sau: 
+
         http://rockmongo.com/downloads down phiên bản mới nhất (vì không liên kết với bản cài nào khác nên không yêu cầu về phiên bản)
 
 Sau khi download về ta giải nén và cho vào thư mục C:\xampp\htdocs\
+
     Bước 2: tạo host ảo rockmongo.local như ở trên 
+
 Chú ý: Theo các hướng dẫn thì chúng ta không cần tạo host ảo mà chạy luôn với link:
 http://localhost/rockmongo/index.php
 nhưng do trang mình cài fun cũng thiết lập host ảo nên chúng ta phải thiết lập tất cả các host ảo mà không sử  dụng được localhost nữa.
