@@ -7,3 +7,5 @@ http://stackoverflow.com/questions/1597736/how-to-sort-an-array-of-associative-a
 http://appendto.com/2010/10/how-good-c-habits-can-encourage-bad-javascript-habits-part-1/
 
 https://support.skype.com/es/faq/FA3151/como-bausco-un-archivo-que-me-enviaron-en-skype-para-el-escritorio-de-windows footer beautiful
+
+http://vozforums.com/showthread.php?p=59221641
