@@ -14,3 +14,5 @@ http://jigsaw.w3.org/css-validator/
 parser minCSS
 
 http://pixelbell.com/jquery-image-and-content-slider-plugins/
+
+http://d2o0t5hpnwv4c1.cloudfront.net/036_BetterBlogRoll/sourceFiles/index.html#2
