@@ -12,3 +12,5 @@ http://vozforums.com/showthread.php?p=59221641
 
 http://jigsaw.w3.org/css-validator/ 
 parser minCSS
+
+http://pixelbell.com/jquery-image-and-content-slider-plugins/
