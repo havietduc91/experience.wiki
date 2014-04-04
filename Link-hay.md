@@ -9,3 +9,6 @@ http://appendto.com/2010/10/how-good-c-habits-can-encourage-bad-javascript-habit
 https://support.skype.com/es/faq/FA3151/como-bausco-un-archivo-que-me-enviaron-en-skype-para-el-escritorio-de-windows footer beautiful
 
 http://vozforums.com/showthread.php?p=59221641
+
+http://jigsaw.w3.org/css-validator/ 
+parser minCSS
