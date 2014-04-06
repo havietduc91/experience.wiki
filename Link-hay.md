@@ -16,3 +16,5 @@ parser minCSS
 http://pixelbell.com/jquery-image-and-content-slider-plugins/
 
 http://d2o0t5hpnwv4c1.cloudfront.net/036_BetterBlogRoll/sourceFiles/index.html#2
+
+http://www.insprinto.com.au/blog/php-why-you-need-to-use-xdebug
