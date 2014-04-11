@@ -20,3 +20,5 @@ http://d2o0t5hpnwv4c1.cloudfront.net/036_BetterBlogRoll/sourceFiles/index.html#2
 http://www.insprinto.com.au/blog/php-why-you-need-to-use-xdebug
 
 http://stackoverflow.com/questions/3666306/how-to-iterate-utf-8-string-in-php
+
+http://lifehacker.com/5743814/become-a-command-line-ninja-with-these-time-saving-shortcuts
