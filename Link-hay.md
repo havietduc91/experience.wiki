@@ -26,3 +26,7 @@ http://lifehacker.com/5743814/become-a-command-line-ninja-with-these-time-saving
 http://prose.io
 
 https://help.github.com/articles/github-flavored-markdown
+
+http://meta.osqa.net/
+
+http://ask.com/
