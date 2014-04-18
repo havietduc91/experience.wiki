@@ -38,3 +38,5 @@ http://w3layouts.com/mobile-application-templates/page/2/
 http://www.technologybell.com/free-web-templates/
 
 http://w3layouts.com/
+
+http://www.oodlestechnologies.com/blogs/Installing-and-configuring-PhoneGap-for-iOS,-Android-and-Windows-Mobile-development-projects
