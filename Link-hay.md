@@ -45,4 +45,4 @@ http://julianhigman.com/blog/2013/10/17/notes-on-setting-up-phonegap-on-ubuntu-f
 
 http://w3layouts.com/?l=1588&t=pack
 
-http://www.themeclue.com/
+http://www.themeclue.com/ Navigation bootstrap
