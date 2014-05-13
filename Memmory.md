@@ -1,0 +1,1 @@
+Hj sang ngay moi roi ne, ngay 19-9 day D ah, ngay sinh nhat cua 1 ai do ma H rat quy men. Chuc cho nguoi ay them tuoi moi them nhieu niem vui, H thich nu cuoi ay, cuoi nhieu vao nhehj. Chuc ng ay thanh cong trong hoc tap, cong viec va cuoc song. Happy birthday nha'.
